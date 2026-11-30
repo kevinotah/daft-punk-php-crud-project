@@ -1,0 +1,30 @@
+{
+  "name": "daft-punk-php-crud-project",
+  "version": "1.0.0",
+  "description": "This project is a native PHP web application for managing a Daft Punk track library. It demonstrates real-world web development skills: PDO database access, OOP design, session management, and a user-friendly cyberpunk-themed interface.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kevinotah/daft-punk-php-crud-project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/kevinotah/daft-punk-php-crud-project/issues"
+  },
+  "homepage": "https://github.com/kevinotah/daft-punk-php-crud-project#readme",
+  "devDependencies": {
+    "@semantic-release/commit-analyzer": "^13.0.1",
+    "@semantic-release/github": "^12.0.11",
+    "@semantic-release/release-notes-generator": "^14.1.1",
+    "semantic-release": "^25.0.9"
+  }
+}
