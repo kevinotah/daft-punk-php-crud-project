@@ -1,0 +1,14 @@
+{
+    "name": "otahk/daft-punk-php-crud-project",
+    "authors": [
+        {
+            "name": "Kevin Otah",
+            "email": "kevin.ogbusuo@epita.fr"
+        }
+    ],
+    "require": {
+        "monolog/monolog": "^3.13",
+        "laravel/framework": "^12.74",
+        "guzzlehttp/guzzle": "^7.17"
+    }
+}
