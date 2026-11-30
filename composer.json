@@ -9,6 +9,6 @@
     "require": {
         "monolog/monolog": "^3.13",
         "laravel/framework": "^12.74",
-        "guzzlehttp/guzzle": "^7.17"
+        "guzzlehttp/guzzle": "^8.0"
     }
 }
